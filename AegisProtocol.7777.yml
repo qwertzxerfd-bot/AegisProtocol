@@ -1,0 +1,19 @@
+is_enabled: true
+debug: false
+server_title: |-
+  <size=40><b><color=#7DD3FC>СЕКТОР 19</color></b></size>
+  <size=14><color=#5F7990>ПРОТОКОЛ «ЭГИДА»</color></size>
+welcome_duration: 8
+round_start_duration: 7
+welcome_vertical_offset: 2.8
+round_start_vertical_offset: 3.2
+welcome_message: |-
+  {server}
+
+  <size=22><color=#F8FAFC>Добро пожаловать, <b><color=#FCD34D>{player}</color></b></color></size>
+  <size=16><color=#B7C7D8>В комплексе: <color=#86EFAC>{online}</color>  •  Соблюдайте протокол  •  Выживите любой ценой</color></size>
+round_start_message: |-
+  {server}
+
+  <size=21><color=#F8FAFC><b>РАУНД НАЧАЛСЯ</b></color></size>
+  <size=16><color=#B7C7D8>В комплексе: <color=#86EFAC>{online}</color>  •  Действуйте быстро. Доверяйте осторожно.</color></size>
